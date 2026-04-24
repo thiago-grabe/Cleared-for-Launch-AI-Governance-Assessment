@@ -214,14 +214,24 @@ The notebook prints formatted summaries at each step (system overview, complianc
 
 ## Submission Checklist
 
-Before submitting, verify:
+- [x] `governance_assessment.ipynb` — All TODO cells completed and runnable (Steps 0–8)
+- [x] `governance_workbook.xlsx` — All 6 sheets filled (270/270 yellow cells; no placeholder text)
+- [x] `results/` folder contains 6 PNG files:
+  - [x] `risk_heatmap.png`
+  - [x] `risk_mitigation_comparison.png`
+  - [x] `vendor_evaluation_chart.png`
+  - [x] `model_card_performance.png`
+  - [x] `monitoring_dashboard.png`
+  - [x] `executive_dashboard.png`
 
-- [ ] `governance_assessment.ipynb` — All TODO cells completed and runnable
-- [ ] `governance_workbook.xlsx` — All 6 sheets filled in (no remaining `[prompt]` text)
-- [ ] `results/` folder contains 6 PNG files:
-  - `risk_heatmap.png`
-  - `risk_mitigation_comparison.png`
-  - `vendor_evaluation_chart.png`
-  - `model_card_performance.png`
-  - `monitoring_dashboard.png`
-  - `executive_dashboard.png`
+## Key Findings
+
+| Area | Result |
+|---|---|
+| EU AI Act Classification | HIGH-RISK under Article 6(1) — MDR 2017/745 Class IIa medical device |
+| Compliance Gaps | 1 Critical (Art. 15 Accuracy), 6 High, 7 Medium, 2 Low |
+| Risk Posture | 1 Critical (R-001 Hallucinations score=20), 7 High; post-mitigation 47.5% reduction |
+| Vendor Score | FoundationHealth 65.2% (Medium Risk) — conditional approval recommended |
+| Model Performance | Overall Top-3 accuracy 91.7% ✓; 4 subgroups failing (Rare Diseases 71.2%, Multi-morbidity 74.0%) |
+| Hallucination Rate | 3.4% — exceeds `<2.0%` target; patient safety concern |
+| Overall Readiness | ~49% — DO NOT LAUNCH September 2025; recommend March 2026 after critical gaps resolved |
